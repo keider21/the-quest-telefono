@@ -1,8 +1,8 @@
 {
-  "version": 19,
-  "nombre": "Versión 0.19",
-  "notas": "Cinemática de inicio con narrador: sale la primera vez que abres el juego y se salta tocando dos veces. Efectos nuevos de hechizos y golpes.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.19/TheQuest-telefono.apk",
-  "bytes": 256080094,
-  "sha256": "0e30cc32c6ca156f8b42a1eb003f511610a4a3aaed4173c7bc9e7c912d71a1b9"
+  "version": 20,
+  "nombre": "Versión 0.20",
+  "notas": "La ropa de tela se ve puesta en las seis razas: capucha, camisa, pantalón y zapatos. Ponte cada pieza desde la mochila, en Villa Ceniza.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.20/TheQuest-telefono.apk",
+  "bytes": 267974310,
+  "sha256": "d72220ebc83798db5b3f1ff57992c62ef8c8591a877db7f2d956bf5b016ef6b8"
 }
