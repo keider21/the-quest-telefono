@@ -1,0 +1,8 @@
+{
+  "version": 19,
+  "nombre": "Versión 0.19",
+  "notas": "Cinemática de inicio con narrador: sale la primera vez que abres el juego y se salta tocando dos veces. Efectos nuevos de hechizos y golpes.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.19/TheQuest-telefono.apk",
+  "bytes": 256080094,
+  "sha256": "0e30cc32c6ca156f8b42a1eb003f511610a4a3aaed4173c7bc9e7c912d71a1b9"
+}
