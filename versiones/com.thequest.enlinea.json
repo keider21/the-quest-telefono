@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "nombre": "Versión 2",
+  "notas": "El teclado ya no tapa el código y hay botón Pegar. Dejas de atacar cuando el goblin cae. Aviso de actualizaciones dentro del juego.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/en-linea-2/QuestEnLinea.apk",
+  "bytes": 153856407,
+  "sha256": "832184e9c8cc8098b36e4d9efe5ac1ecf8edb249cbedb1d2b55dc4103c7e9c68"
+}
