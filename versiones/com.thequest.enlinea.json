@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "nombre": "Versión 2",
-  "notas": "El teclado ya no tapa el código y hay botón Pegar. Dejas de atacar cuando el goblin cae. Aviso de actualizaciones dentro del juego.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/en-linea-2/QuestEnLinea.apk",
-  "bytes": 153856407,
-  "sha256": "832184e9c8cc8098b36e4d9efe5ac1ecf8edb249cbedb1d2b55dc4103c7e9c68"
+  "version": 4,
+  "nombre": "En línea 4",
+  "notas": "Mochila con equipo y misiones, mesa de trabajo, oficios, lobito que te sigue y se monta, cámara más cerca (fija o libre), menos árboles y casas construidas entre todos: cada uno pone materiales y se ve quién ayudó.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/en-linea-4/QuestEnLinea.apk",
+  "bytes": 155472375,
+  "sha256": "9f48c3c91e4e778ef3a7750f97626500c2b224de92e9b27a566b4b2a321f332e"
 }
