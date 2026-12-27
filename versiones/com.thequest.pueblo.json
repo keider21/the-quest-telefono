@@ -1,8 +1,8 @@
 {
-  "version": 20,
-  "nombre": "Versión 0.20",
-  "notas": "La ropa de tela se ve puesta en las seis razas: capucha, camisa, pantalón y zapatos. Ponte cada pieza desde la mochila, en Villa Ceniza.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.20/TheQuest-telefono.apk",
-  "bytes": 267974310,
-  "sha256": "d72220ebc83798db5b3f1ff57992c62ef8c8591a877db7f2d956bf5b016ef6b8"
+  "version": 21,
+  "nombre": "Versión 0.21",
+  "notas": "Villa Ceniza ahora está dentro de un volcán, con lago y pesca. Botones más limpios: los ataques salen al pelear. Al recoger se ven el hacha, el pico y la hoz. Los personajes nuevos empiezan en las ruinas con ropa rota y un palo. Tu partida sigue igual.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.21/TheQuest-telefono.apk",
+  "bytes": 264649966,
+  "sha256": "ad84460409b58e789dbac320ce107515c48c715c7b83bc0fbb1d3f9ee689ab9f"
 }
