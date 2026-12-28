@@ -1,8 +1,8 @@
 {
-  "version": 21,
-  "nombre": "Versión 0.21",
-  "notas": "Villa Ceniza ahora está dentro de un volcán, con lago y pesca. Botones más limpios: los ataques salen al pelear. Al recoger se ven el hacha, el pico y la hoz. Los personajes nuevos empiezan en las ruinas con ropa rota y un palo. Tu partida sigue igual.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.21/TheQuest-telefono.apk",
-  "bytes": 264649966,
-  "sha256": "ad84460409b58e789dbac320ce107515c48c715c7b83bc0fbb1d3f9ee689ab9f"
+  "version": 22,
+  "nombre": "Versión 0.22",
+  "notas": "Una sola app: al abrirla eliges Jugar solo o Jugar en línea. Tu partida de siempre sigue igual. En línea hay los dos mapas, volcán y pesca, y ves la ropa y la montura de los demás. Quest En Línea ya no hace falta.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.22/TheQuestPueblo.apk",
+  "bytes": 278348203,
+  "sha256": "8b50519684b507970fc8ed7480c8d99b21cbfa7911d793d6546a05a9bf0b89de"
 }
