@@ -1,8 +1,8 @@
 {
-  "version": 22,
-  "nombre": "Versión 0.22",
-  "notas": "Una sola app: al abrirla eliges Jugar solo o Jugar en línea. Tu partida de siempre sigue igual. En línea hay los dos mapas, volcán y pesca, y ves la ropa y la montura de los demás. Quest En Línea ya no hace falta.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.22/TheQuestPueblo.apk",
-  "bytes": 278348203,
-  "sha256": "8b50519684b507970fc8ed7480c8d99b21cbfa7911d793d6546a05a9bf0b89de"
+  "version": 23,
+  "nombre": "Versión 0.23",
+  "notas": "Ahora ves cuánto falta por cargar. La primera vez puedes entrar sin la cinemática. En teléfonos con poca memoria usa dibujos más ligeros. Tu partida sigue igual.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.23/TheQuestPueblo.apk",
+  "bytes": 278360027,
+  "sha256": "f05cc7a399e93bb01187469aea08d3e623369fd26722e31946b8763a5e913018"
 }
