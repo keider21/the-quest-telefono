@@ -1,8 +1,8 @@
 {
-  "version": 23,
-  "nombre": "Versión 0.23",
-  "notas": "Ahora ves cuánto falta por cargar. La primera vez puedes entrar sin la cinemática. En teléfonos con poca memoria usa dibujos más ligeros. Tu partida sigue igual.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.23/TheQuestPueblo.apk",
-  "bytes": 278360027,
-  "sha256": "f05cc7a399e93bb01187469aea08d3e623369fd26722e31946b8763a5e913018"
+  "version": 24,
+  "nombre": "Versión 0.24",
+  "notas": "Cierra sesión en Ajustes y juega con otro de tus personajes o crea uno nuevo. Al volver a la app sigues en línea, sin pausa. Cinemática nueva en video: se salta con dos toques y la ves cuando quieras. Subes al lobo en 1,5 segundos. Misiones por capítulos.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.24/TheQuestPueblo.apk",
+  "bytes": 335403979,
+  "sha256": "ea306699f03a1c59626225d01b141e55df46c3178fb2d319eaaa137dc3c8c2ba"
 }
