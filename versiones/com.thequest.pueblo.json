@@ -1,8 +1,8 @@
 {
-  "version": 24,
-  "nombre": "Versión 0.24",
-  "notas": "Cierra sesión en Ajustes y juega con otro de tus personajes o crea uno nuevo. Al volver a la app sigues en línea, sin pausa. Cinemática nueva en video: se salta con dos toques y la ves cuando quieras. Subes al lobo en 1,5 segundos. Misiones por capítulos.",
-  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.24/TheQuestPueblo.apk",
-  "bytes": 335403979,
-  "sha256": "ea306699f03a1c59626225d01b141e55df46c3178fb2d319eaaa137dc3c8c2ba"
+  "version": 25,
+  "nombre": "Versión 0.25",
+  "notas": "Ya no se atraviesan muros ni casas, y se sube por todas las escaleras. Casas por dentro. Muelle con barandas. El Gran Árbol crece con agua y runas. Botón de picar aparte de Atacar. Palo: golpear o lanzar. Los monstruos persiguen menos. Cerrar sesión pregunta y sale al instante. Modo prueba: materiales sin fin.",
+  "url": "https://github.com/keider21/the-quest-telefono/releases/download/v0.25/TheQuestPueblo.apk",
+  "bytes": 335967619,
+  "sha256": "2308de2a9b2731a4309a9c752d5a581849afeb8ada8a002835eb5faf6bdb8b9d"
 }
